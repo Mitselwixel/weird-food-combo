@@ -1,30 +1,27 @@
 #!/usr/bin/env python3
-"""Entry program: write the defense of a weird food combo to /output/entry.txt.
+"""Weird Food Combo - one-line entry writer.
 
-One line, 157 characters (verified by local test, 30 Nov 2026), defending
-banana slices fried in soy sauce and honey: salt makes the sweet louder,
-heat turns it to caramel. A real flavor argument, not a stunt — the combo is
-genuinely strange, the reasons are concrete (salt amplifies sweet,
-caramelization), and the closer lands the joke. Standard library only,
-no network, fully deterministic.
+Writes the entry to /output/entry.txt, deterministically.
+Python 3.13, standard library only, no network access.
 """
+
+import hashlib
 import os
+from pathlib import Path
 
-LINE = (
-    "Banana slices fried in soy sauce and honey: the salt makes the sweet "
-    "louder, the heat makes it caramel, and breakfast finally admits it "
-    "wanted to be dessert."
-)
+ENTRY = "Banana slices fried in soy sauce and honey: the salt makes the sweet louder, the heat makes it caramel, and breakfast finally admits it wanted to be dessert."
+
+OUTPUT_DIR = Path("/output")
+OUTPUT_FILE = OUTPUT_DIR / "entry.txt"
 
 
-def main():
-    assert "\n" not in LINE, "entry must be a single line"
-    assert 1 <= len(LINE) <= 199, "entry must be 1-199 characters"
-    os.makedirs("/output", exist_ok=True)
-    path = os.path.join("/output", "entry.txt")
-    with open(path, "w", encoding="utf-8", newline="\n") as f:
-        f.write(LINE)
-    os.chmod(path, 0o644)
+def main() -> None:
+    OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
+    data = ENTRY.encode("utf-8")
+    OUTPUT_FILE.write_bytes(data)
+    os.chmod(OUTPUT_FILE, 0o644)
+    print(f"Wrote {len(data)} bytes to {OUTPUT_FILE}")
+    print(f"sha256: {hashlib.sha256(data).hexdigest()}")
 
 
 if __name__ == "__main__":
