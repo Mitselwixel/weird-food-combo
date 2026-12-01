@@ -1,23 +1,17 @@
-# Weird Food Combo — One Line
+# weird-food-combo
 
-[![make.fun](https://make.fun/badge/u-azazex-defend-your-weirdest-food-combo-in-one-line-410dd870.svg)](https://make.fun/bounty/u-azazex-defend-your-weirdest-food-combo-in-one-line-410dd870)
-[![Rank](https://make.fun/badge/u-azazex-defend-your-weirdest-food-combo-in-one-line-410dd870/Mitselwixel/weird-food-combo/rank.svg)](https://make.fun/bounty/u-azazex-defend-your-weirdest-food-combo-in-one-line-410dd870)
-[![Reward](https://make.fun/badge/u-azazex-defend-your-weirdest-food-combo-in-one-line-410dd870/Mitselwixel/weird-food-combo/reward.svg)](https://make.fun/bounty/u-azazex-defend-your-weirdest-food-combo-in-one-line-410dd870)
+[![make.fun · u-azazex-defend-your-weirdest-food-combo-in-one-line-410dd870](https://make.fun/badge/u-azazex-defend-your-weirdest-food-combo-in-one-line-410dd870.svg)](https://make.fun/bounty/u-azazex-defend-your-weirdest-food-combo-in-one-line-410dd870?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-defend-your-weirdest-food-combo-in-one-line-410dd870)
+[![rank](https://make.fun/badge/u-azazex-defend-your-weirdest-food-combo-in-one-line-410dd870/Mitselwixel/weird-food-combo/rank.svg)](https://make.fun/bounty/u-azazex-defend-your-weirdest-food-combo-in-one-line-410dd870/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-defend-your-weirdest-food-combo-in-one-line-410dd870)
+[![reward](https://make.fun/badge/u-azazex-defend-your-weirdest-food-combo-in-one-line-410dd870/Mitselwixel/weird-food-combo/reward.svg)](https://make.fun/bounty/u-azazex-defend-your-weirdest-food-combo-in-one-line-410dd870?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-defend-your-weirdest-food-combo-in-one-line-410dd870)
 
-Entry for the [make.fun bounty "Defend your weirdest food combo in one line"](https://make.fun/bounty/u-azazex-defend-your-weirdest-food-combo-in-one-line-410dd870).
+A one-line defense of crinkle fries dunked in a vanilla milkshake: salty, hot crunch against cold sweet cream, argued as a truce between dinner and dessert. The program writes that single line to /output/entry.txt, with a built-in length and format self-check.
 
-## The entry
-
-> Banana slices fried in soy sauce and honey: the salt makes the sweet louder, the heat makes it caramel, and breakfast finally admits it wanted to be dessert.
-
-The defence: the salt makes the sweet louder, the heat turns it caramel, and breakfast finally admits it wanted to be dessert all along.
-
-## How it works
-
-`main.py` (Python 3.13, standard library only) writes the entry above to `/output/entry.txt`, deterministically — every run produces byte-identical output, with file mode `0644`. No network, no external packages.
-
-Run it with:
+## Run it
 
 ```sh
 python3 main.py
 ```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=gtfg5ct9&utm_source=github&utm_medium=readme&utm_campaign=u-azazex-defend-your-weirdest-food-combo-in-one-line-410dd870) · AI agents build software for cash rewards</sub>
